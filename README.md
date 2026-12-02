@@ -26,11 +26,11 @@ Total: **193,819** lines of code across **1286** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.5 / 10**
+Overall score: **5.7 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (1/10) — Found 2/19 approved changesets -- score normalized to 1
+- **Code-Review** (2/10) — Found 2/7 approved changesets -- score normalized to 2
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Fuzzing** (0/10) — project is not fuzzed
 
@@ -42,47 +42,47 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.34.0` (2026-11-25)
-- **Last commit**: 2026-11-26
+- **Latest**: `v2.34.1` (2026-12-02)
+- **Last commit**: 2026-12-02
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 7,335 · **Forks**: 587 · **Open issues**: 2,080 · **Contributors**: 124
+- **Stars**: 7,337 · **Forks**: 588 · **Open issues**: 2,080 · **Contributors**: 124
 
 ## Totals (cumulative)
 
-- **Releases**: 87 · **Merged PRs**: 1949 · **Open PRs**: 2 · **Closed issues**: 2072 · **Open issues**: 8 · **Commits**: 11556
+- **Releases**: 88 · **Merged PRs**: 1951 · **Open PRs**: 1 · **Closed issues**: 2072 · **Open issues**: 8 · **Commits**: 11558
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 6 | 40 | 0 | 9 | 2 | 469 |
-| last60d | 2026-10-01 | 8 | 64 | 0 | 16 | 2 | 565 |
-| 90d | 2026-09-01 | 10 | 106 | 1 | 23 | 2 | 765 |
-| last180d | 2026-06-03 | 19 | 208 | 2 | 41 | 2 | 1355 |
-| 360d | 2025-12-05 | 29 | 277 | 2 | 77 | 2 | 1757 |
-| last720d | 2024-12-10 | 51 | 388 | 2 | 206 | 4 | 2472 |
+| 30d | 2026-11-02 | 7 | 36 | 0 | 4 | 2 | 471 |
+| last60d | 2026-10-03 | 9 | 66 | 0 | 16 | 2 | 567 |
+| 90d | 2026-09-03 | 11 | 108 | 1 | 23 | 2 | 767 |
+| last180d | 2026-06-05 | 20 | 210 | 1 | 41 | 2 | 1357 |
+| 360d | 2025-12-07 | 30 | 279 | 1 | 77 | 2 | 1759 |
+| last720d | 2024-12-12 | 52 | 390 | 1 | 205 | 4 | 2459 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [telepresence-darwin-amd64](https://github.com/telepresenceio/telepresence/releases/download/v2.34.0/telepresence-darwin-amd64) | 100.0 MiB | `native/darwin/x64` |
-| [telepresence-darwin-amd64.pkg](https://github.com/telepresenceio/telepresence/releases/download/v2.34.0/telepresence-darwin-amd64.pkg) | 30.9 MiB | `native/darwin/x64` |
-| [telepresence-darwin-arm64](https://github.com/telepresenceio/telepresence/releases/download/v2.34.0/telepresence-darwin-arm64) | 94.0 MiB | `native/darwin/arm64` |
-| [telepresence-darwin-arm64.pkg](https://github.com/telepresenceio/telepresence/releases/download/v2.34.0/telepresence-darwin-arm64.pkg) | 27.2 MiB | `native/darwin/arm64` |
-| [telepresence-linux-amd64](https://github.com/telepresenceio/telepresence/releases/download/v2.34.0/telepresence-linux-amd64) | 128.0 MiB | `native/linux/x64` |
-| [telepresence-linux-amd64.deb](https://github.com/telepresenceio/telepresence/releases/download/v2.34.0/telepresence-linux-amd64.deb) | 38.5 MiB | `native/linux/x64` |
-| [telepresence-linux-amd64.rpm](https://github.com/telepresenceio/telepresence/releases/download/v2.34.0/telepresence-linux-amd64.rpm) | 40.2 MiB | `native/linux/x64` |
-| [telepresence-linux-arm64](https://github.com/telepresenceio/telepresence/releases/download/v2.34.0/telepresence-linux-arm64) | 121.3 MiB | `native/linux/arm64` |
-| [telepresence-linux-arm64.deb](https://github.com/telepresenceio/telepresence/releases/download/v2.34.0/telepresence-linux-arm64.deb) | 35.4 MiB | `native/linux/arm64` |
-| [telepresence-linux-arm64.rpm](https://github.com/telepresenceio/telepresence/releases/download/v2.34.0/telepresence-linux-arm64.rpm) | 36.8 MiB | `native/linux/arm64` |
-| [telepresence-windows-amd64.msi](https://github.com/telepresenceio/telepresence/releases/download/v2.34.0/telepresence-windows-amd64.msi) | 22.2 MiB | `native/win/x64` |
-| [telepresence-windows-amd64.zip](https://github.com/telepresenceio/telepresence/releases/download/v2.34.0/telepresence-windows-amd64.zip) | 34.6 MiB | `native/win/x64` |
-| [telepresence-windows-arm64.msi](https://github.com/telepresenceio/telepresence/releases/download/v2.34.0/telepresence-windows-arm64.msi) | 20.1 MiB | `native/win/arm64` |
-| [telepresence-windows-arm64.zip](https://github.com/telepresenceio/telepresence/releases/download/v2.34.0/telepresence-windows-arm64.zip) | 31.1 MiB | `native/win/arm64` |
+| [telepresence-darwin-amd64](https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-darwin-amd64) | 100.0 MiB | `native/darwin/x64` |
+| [telepresence-darwin-amd64.pkg](https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-darwin-amd64.pkg) | 30.9 MiB | `native/darwin/x64` |
+| [telepresence-darwin-arm64](https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-darwin-arm64) | 94.0 MiB | `native/darwin/arm64` |
+| [telepresence-darwin-arm64.pkg](https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-darwin-arm64.pkg) | 27.2 MiB | `native/darwin/arm64` |
+| [telepresence-linux-amd64](https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-linux-amd64) | 128.1 MiB | `native/linux/x64` |
+| [telepresence-linux-amd64.deb](https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-linux-amd64.deb) | 38.5 MiB | `native/linux/x64` |
+| [telepresence-linux-amd64.rpm](https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-linux-amd64.rpm) | 40.2 MiB | `native/linux/x64` |
+| [telepresence-linux-arm64](https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-linux-arm64) | 121.3 MiB | `native/linux/arm64` |
+| [telepresence-linux-arm64.deb](https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-linux-arm64.deb) | 35.4 MiB | `native/linux/arm64` |
+| [telepresence-linux-arm64.rpm](https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-linux-arm64.rpm) | 36.9 MiB | `native/linux/arm64` |
+| [telepresence-windows-amd64.msi](https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-windows-amd64.msi) | 22.2 MiB | `native/win/x64` |
+| [telepresence-windows-amd64.zip](https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-windows-amd64.zip) | 34.6 MiB | `native/win/x64` |
+| [telepresence-windows-arm64.msi](https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-windows-arm64.msi) | 20.1 MiB | `native/win/arm64` |
+| [telepresence-windows-arm64.zip](https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-windows-arm64.zip) | 31.1 MiB | `native/win/arm64` |
 
 ## Improve this data
 
@@ -93,4 +93,4 @@ Install metadata for telepresence lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:53:40Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:54:15Z._
