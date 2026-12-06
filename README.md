@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 7,338 · **Forks**: 588 · **Open issues**: 2,080 · **Contributors**: 124
+- **Stars**: 7,338 · **Forks**: 589 · **Open issues**: 2,080 · **Contributors**: 124
 
 ## Totals (cumulative)
 
-- **Releases**: 88 · **Merged PRs**: 1951 · **Open PRs**: 1 · **Closed issues**: 2072 · **Open issues**: 8 · **Commits**: 11558
+- **Releases**: 88 · **Merged PRs**: 1951 · **Open PRs**: 2 · **Closed issues**: 2072 · **Open issues**: 8 · **Commits**: 11558
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 7 | 33 | 0 | 4 | 2 | 471 |
-| last60d | 2026-10-06 | 9 | 66 | 0 | 16 | 2 | 567 |
-| 90d | 2026-09-06 | 11 | 108 | 1 | 23 | 2 | 767 |
-| last180d | 2026-06-08 | 20 | 199 | 1 | 40 | 2 | 1357 |
-| 360d | 2025-12-10 | 30 | 279 | 1 | 77 | 2 | 1759 |
-| last720d | 2024-12-15 | 51 | 389 | 1 | 204 | 4 | 2448 |
+| 30d | 2026-11-06 | 7 | 33 | 1 | 4 | 2 | 455 |
+| last60d | 2026-10-07 | 9 | 65 | 1 | 16 | 2 | 552 |
+| 90d | 2026-09-07 | 11 | 108 | 2 | 23 | 2 | 762 |
+| last180d | 2026-06-09 | 20 | 198 | 2 | 40 | 2 | 1319 |
+| 360d | 2025-12-11 | 30 | 278 | 2 | 77 | 2 | 1751 |
+| last720d | 2024-12-16 | 51 | 389 | 2 | 203 | 4 | 2448 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for telepresence lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:29:17Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:50:23Z._
