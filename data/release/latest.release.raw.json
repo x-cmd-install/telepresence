@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 104876488,
       "digest": "sha256:1181a7bebe56d651a064af1cff2048d31a733e4d31457ebaaa1a61f5bb65bd71",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-12-02T02:33:32Z",
       "updated_at": "2026-12-02T02:33:37Z",
       "browser_download_url": "https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-darwin-amd64"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 32374855,
       "digest": "sha256:7906d61bd9a6e8fa7a81195fcfb2a4dbd6059c1ddbaf89f474c88eebaa924c87",
-      "download_count": 417,
+      "download_count": 521,
       "created_at": "2026-12-02T02:49:19Z",
       "updated_at": "2026-12-02T02:49:20Z",
       "browser_download_url": "https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-darwin-amd64.pkg"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 98581074,
       "digest": "sha256:d5c1c22065d7ea189b3d2b4016aeea5f6a45daa597672c4708e31bb415b06933",
-      "download_count": 487,
+      "download_count": 537,
       "created_at": "2026-12-02T02:33:28Z",
       "updated_at": "2026-12-02T02:33:32Z",
       "browser_download_url": "https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-darwin-arm64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 28478691,
       "digest": "sha256:608a109df017742ad2d26fd0c8e6765352e1b7c4abd61ef6a2de50a67f12ad5b",
-      "download_count": 437,
+      "download_count": 542,
       "created_at": "2026-12-02T02:51:53Z",
       "updated_at": "2026-12-02T02:51:55Z",
       "browser_download_url": "https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-darwin-arm64.pkg"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 134277240,
       "digest": "sha256:e5b893bda2387a654e0658400483744b064e3bdd80d8053ca6034511945a3868",
-      "download_count": 1208,
+      "download_count": 1533,
       "created_at": "2026-12-02T02:33:21Z",
       "updated_at": "2026-12-02T02:33:27Z",
       "browser_download_url": "https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-linux-amd64"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 40325828,
       "digest": "sha256:313bb783e8b00505c0e903a74a9645724b74fe71856a902ac9c03c1cb861302f",
-      "download_count": 59,
+      "download_count": 85,
       "created_at": "2026-12-02T02:33:18Z",
       "updated_at": "2026-12-02T02:33:21Z",
       "browser_download_url": "https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-linux-amd64.deb"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 42172116,
       "digest": "sha256:298335f1c4108b8c5c46ee07a617cebcadb1af0804b1f6e17aaf4ab5e5e95523",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-02T02:33:15Z",
       "updated_at": "2026-12-02T02:33:17Z",
       "browser_download_url": "https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-linux-amd64.rpm"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 127176656,
       "digest": "sha256:54462fde066cff7faaeb14c170a18a82210cd7763baab044ed7ad0c6f5b0455c",
-      "download_count": 41,
+      "download_count": 44,
       "created_at": "2026-12-02T02:33:09Z",
       "updated_at": "2026-12-02T02:33:15Z",
       "browser_download_url": "https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-linux-arm64"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 38697466,
       "digest": "sha256:2eb1ee2199cb2e3be57734ab4f595b7aa11857e5e73c20886b9cb0aaf428a713",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-02T02:33:05Z",
       "updated_at": "2026-12-02T02:33:07Z",
       "browser_download_url": "https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-linux-arm64.rpm"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 23314432,
       "digest": "sha256:587bd0545b5c1b51732e450291de159b933e48949de6b5a93861aef4e89cc07b",
-      "download_count": 29,
+      "download_count": 33,
       "created_at": "2026-12-02T02:50:38Z",
       "updated_at": "2026-12-02T02:50:39Z",
       "browser_download_url": "https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-windows-amd64.msi"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 36292662,
       "digest": "sha256:d9c3c0e2d5ac89ba6613a7f5358c000c95db3e20873861b0ca733db11e46e7b8",
-      "download_count": 34,
+      "download_count": 36,
       "created_at": "2026-12-02T02:50:38Z",
       "updated_at": "2026-12-02T02:50:39Z",
       "browser_download_url": "https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-windows-amd64.zip"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 21061632,
       "digest": "sha256:4848486553e9a8454ef135fb85d77c43d0a2861c75b3a097d5a166277a8feaab",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-02T02:50:10Z",
       "updated_at": "2026-12-02T02:50:12Z",
       "browser_download_url": "https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-windows-arm64.msi"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 32601705,
       "digest": "sha256:b5d21c1e83eb4118dba37f732661a739154dd4e66d3ac6ff83780a95faa4bd26",
-      "download_count": 14,
+      "download_count": 15,
       "created_at": "2026-12-02T02:50:11Z",
       "updated_at": "2026-12-02T02:50:12Z",
       "browser_download_url": "https://github.com/telepresenceio/telepresence/releases/download/v2.34.1/telepresence-windows-arm64.zip"
