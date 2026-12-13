@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 6 | 29 | 1 | 2 | 2 | 455 |
-| last60d | 2026-10-13 | 8 | 61 | 1 | 16 | 2 | 552 |
-| 90d | 2026-09-13 | 11 | 108 | 2 | 23 | 2 | 762 |
-| last180d | 2026-06-15 | 20 | 191 | 2 | 38 | 2 | 1319 |
-| 360d | 2025-12-17 | 30 | 278 | 2 | 77 | 2 | 1751 |
-| last720d | 2024-12-22 | 50 | 385 | 2 | 201 | 4 | 2428 |
+| 30d | 2026-11-13 | 6 | 26 | 1 | 1 | 2 | 384 |
+| last60d | 2026-10-14 | 8 | 61 | 1 | 16 | 2 | 528 |
+| 90d | 2026-09-14 | 11 | 108 | 2 | 23 | 2 | 715 |
+| last180d | 2026-06-16 | 20 | 190 | 2 | 38 | 2 | 1297 |
+| 360d | 2025-12-18 | 30 | 278 | 2 | 77 | 2 | 1739 |
+| last720d | 2024-12-23 | 50 | 384 | 2 | 201 | 4 | 2428 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for telepresence lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:47:25Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:47:40Z._
