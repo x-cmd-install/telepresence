@@ -14,12 +14,12 @@ x install telepresence
 
 ## Code insight
 
-Total: **193,819** lines of code across **1286** files in the top 5 languages.
+Total: **193,858** lines of code across **1286** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 176,864 | 23,685 | 22,406 | 1193 |
-| Yaml | 9,771 | 408 | 164 | 77 |
+| Go | 176,893 | 23,679 | 22,403 | 1193 |
+| Yaml | 9,779 | 408 | 164 | 77 |
 | Svg | 1,764 | 0 | 0 | 2 |
 | Json | 1,636 | 0 | 0 | 6 |
 | Protobuf | 1,018 | 812 | 540 | 8 |
@@ -30,7 +30,7 @@ Overall score: **5.7 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (2/10) — Found 2/7 approved changesets -- score normalized to 2
+- **Code-Review** (2/10) — Found 2/8 approved changesets -- score normalized to 2
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Fuzzing** (0/10) — project is not fuzzed
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.34.1` (2026-12-02)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-14
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 7,340 · **Forks**: 588 · **Open issues**: 2,080 · **Contributors**: 124
+- **Stars**: 7,340 · **Forks**: 588 · **Open issues**: 2,080 · **Contributors**: 125
 
 ## Totals (cumulative)
 
-- **Releases**: 88 · **Merged PRs**: 1951 · **Open PRs**: 2 · **Closed issues**: 2072 · **Open issues**: 8 · **Commits**: 11558
+- **Releases**: 88 · **Merged PRs**: 1952 · **Open PRs**: 1 · **Closed issues**: 2073 · **Open issues**: 7 · **Commits**: 11561
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 6 | 26 | 1 | 1 | 2 | 384 |
-| last60d | 2026-10-14 | 8 | 61 | 1 | 16 | 2 | 528 |
-| 90d | 2026-09-14 | 11 | 108 | 2 | 23 | 2 | 715 |
-| last180d | 2026-06-16 | 20 | 190 | 2 | 38 | 2 | 1297 |
-| 360d | 2025-12-18 | 30 | 278 | 2 | 77 | 2 | 1739 |
-| last720d | 2024-12-23 | 50 | 384 | 2 | 201 | 4 | 2428 |
+| 30d | 2026-11-14 | 6 | 25 | 0 | 2 | 1 | 387 |
+| last60d | 2026-10-15 | 8 | 61 | 0 | 17 | 1 | 531 |
+| 90d | 2026-09-15 | 11 | 109 | 1 | 23 | 1 | 718 |
+| last180d | 2026-06-17 | 20 | 189 | 1 | 39 | 1 | 1300 |
+| 360d | 2025-12-19 | 30 | 279 | 1 | 78 | 1 | 1742 |
+| last720d | 2024-12-24 | 50 | 385 | 1 | 201 | 3 | 2423 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for telepresence lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:47:40Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T16:34:15Z._
