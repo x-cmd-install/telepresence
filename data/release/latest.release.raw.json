@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 105126944,
       "digest": "sha256:4a3469423eadc4c274030ab2e61d054b8aa9fff9a98f23e87b1ee3c6a9aa43dc",
-      "download_count": 7,
+      "download_count": 11,
       "created_at": "2026-12-17T21:58:39Z",
       "updated_at": "2026-12-17T21:58:43Z",
       "browser_download_url": "https://github.com/telepresenceio/telepresence/releases/download/v2.35.0/telepresence-darwin-amd64"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 32476325,
       "digest": "sha256:a2a03b2520d1a6f914b15dc7a6150be4860fcb8cb79f6ecbf2851fc72f0453a9",
-      "download_count": 38,
+      "download_count": 136,
       "created_at": "2026-12-17T22:05:31Z",
       "updated_at": "2026-12-17T22:05:33Z",
       "browser_download_url": "https://github.com/telepresenceio/telepresence/releases/download/v2.35.0/telepresence-darwin-amd64.pkg"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 98821090,
       "digest": "sha256:adf654b2c8102a3350f7b05542c5e9bc77abbaa1baedebf0ca97b5ebe611981c",
-      "download_count": 48,
+      "download_count": 184,
       "created_at": "2026-12-17T21:58:35Z",
       "updated_at": "2026-12-17T21:58:39Z",
       "browser_download_url": "https://github.com/telepresenceio/telepresence/releases/download/v2.35.0/telepresence-darwin-arm64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 28570765,
       "digest": "sha256:1eea7b7bd3b4bee8f95a1c991acf38b7f64793860bf53344a44dc578e0e79bc3",
-      "download_count": 38,
+      "download_count": 150,
       "created_at": "2026-12-17T22:04:48Z",
       "updated_at": "2026-12-17T22:04:50Z",
       "browser_download_url": "https://github.com/telepresenceio/telepresence/releases/download/v2.35.0/telepresence-darwin-arm64.pkg"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 134564376,
       "digest": "sha256:6d85659f8bb3b667c515494aa691ff254e6fedbd350a5e6abbc40df72d7df6cc",
-      "download_count": 35,
+      "download_count": 95,
       "created_at": "2026-12-17T21:58:30Z",
       "updated_at": "2026-12-17T21:58:34Z",
       "browser_download_url": "https://github.com/telepresenceio/telepresence/releases/download/v2.35.0/telepresence-linux-amd64"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 40440578,
       "digest": "sha256:077cdaf58f925cfea96418a93dae6289ec2815ed22928ab124b49adffaca954a",
-      "download_count": 6,
+      "download_count": 13,
       "created_at": "2026-12-17T21:58:27Z",
       "updated_at": "2026-12-17T21:58:29Z",
       "browser_download_url": "https://github.com/telepresenceio/telepresence/releases/download/v2.35.0/telepresence-linux-amd64.deb"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 42267368,
       "digest": "sha256:5a6b6cc76e09ac212b05889a9babdca5cea645ab6ad7d4aef9ee6a0cb8c1d0ff",
-      "download_count": 5,
+      "download_count": 9,
       "created_at": "2026-12-17T21:58:24Z",
       "updated_at": "2026-12-17T21:58:27Z",
       "browser_download_url": "https://github.com/telepresenceio/telepresence/releases/download/v2.35.0/telepresence-linux-amd64.rpm"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 127439216,
       "digest": "sha256:6df41531a85def1ea6c8b21f818b2206ad8ac2798949a3c322be676d4d595a01",
-      "download_count": 40,
+      "download_count": 201,
       "created_at": "2026-12-17T21:58:20Z",
       "updated_at": "2026-12-17T21:58:24Z",
       "browser_download_url": "https://github.com/telepresenceio/telepresence/releases/download/v2.35.0/telepresence-linux-arm64"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 37184846,
       "digest": "sha256:7e9145ec52f5b5f6c5188c6362d2016f7de613440afbe03c2cb7ad8ec493c7a7",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-17T21:58:17Z",
       "updated_at": "2026-12-17T21:58:19Z",
       "browser_download_url": "https://github.com/telepresenceio/telepresence/releases/download/v2.35.0/telepresence-linux-arm64.deb"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 38754097,
       "digest": "sha256:e4385db8f0380f26fde644d37d4a91bbb74c1335c5be0a820d77b073aeef95f7",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-17T21:58:15Z",
       "updated_at": "2026-12-17T21:58:17Z",
       "browser_download_url": "https://github.com/telepresenceio/telepresence/releases/download/v2.35.0/telepresence-linux-arm64.rpm"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 23371776,
       "digest": "sha256:cd33f7b71638886a64ba3c63ef502c8c1a0d006ec7ced544202264fe6df6100c",
-      "download_count": 3,
+      "download_count": 10,
       "created_at": "2026-12-17T22:06:32Z",
       "updated_at": "2026-12-17T22:06:33Z",
       "browser_download_url": "https://github.com/telepresenceio/telepresence/releases/download/v2.35.0/telepresence-windows-amd64.msi"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 36378956,
       "digest": "sha256:6a1961c1e1d3b54360a9f4eb9881fec97fa7b91f389cf694732b92cd585dff3e",
-      "download_count": 10,
+      "download_count": 18,
       "created_at": "2026-12-17T22:06:32Z",
       "updated_at": "2026-12-17T22:06:34Z",
       "browser_download_url": "https://github.com/telepresenceio/telepresence/releases/download/v2.35.0/telepresence-windows-amd64.zip"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 21123072,
       "digest": "sha256:162ef0bad3862169e400b87597eaceb2cd093b29e75188bfe339dd9910fad45d",
-      "download_count": 3,
+      "download_count": 7,
       "created_at": "2026-12-17T22:05:40Z",
       "updated_at": "2026-12-17T22:05:44Z",
       "browser_download_url": "https://github.com/telepresenceio/telepresence/releases/download/v2.35.0/telepresence-windows-arm64.msi"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 32675655,
       "digest": "sha256:59dfe77069db07df95881a2b647b2331f222dff7adf286e51fb60a55601b21e2",
-      "download_count": 11,
+      "download_count": 15,
       "created_at": "2026-12-17T22:05:40Z",
       "updated_at": "2026-12-17T22:05:42Z",
       "browser_download_url": "https://github.com/telepresenceio/telepresence/releases/download/v2.35.0/telepresence-windows-arm64.zip"
