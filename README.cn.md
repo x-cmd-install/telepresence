@@ -14,12 +14,12 @@ x install telepresence
 
 ## 代码洞察
 
-合计: **194,872** 行代码（覆盖前 5 种语言、共 **1295** 个文件）。
+合计: **195,439** 行代码（覆盖前 5 种语言、共 **1300** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 177,841 | 23,838 | 22,534 | 1202 |
-| Yaml | 9,843 | 408 | 164 | 77 |
+| Go | 178,356 | 23,927 | 22,600 | 1207 |
+| Yaml | 9,895 | 408 | 151 | 77 |
 | Svg | 1,764 | 0 | 0 | 2 |
 | Json | 1,636 | 0 | 0 | 6 |
 | Protobuf | 1,018 | 812 | 540 | 8 |
@@ -42,7 +42,7 @@ x install telepresence
 
 ## 发布
 
-- **最新版本**: `v2.35.1` (2026-12-25)
+- **最新版本**: `v2.35.2` (2026-12-29)
 - **最近提交**: 2026-12-29
 - **Release 含资产**: 14 个
 
@@ -52,37 +52,37 @@ x install telepresence
 
 ## 累计统计
 
-- **发布数**: 90 · **已合并 PR**: 1960 · **开放 PR**: 2 · **已关闭 issue**: 2075 · **开放 issue**: 8 · **提交数**: 11584
+- **发布数**: 91 · **已合并 PR**: 1963 · **开放 PR**: 3 · **已关闭 issue**: 2075 · **开放 issue**: 8 · **提交数**: 11605
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 3 | 11 | 1 | 2 | 1 | 26 |
-| last60d | 2026-10-30 | 9 | 52 | 1 | 13 | 2 | 508 |
-| 90d | 2026-09-30 | 11 | 75 | 1 | 19 | 2 | 593 |
-| last180d | 2026-07-02 | 20 | 190 | 2 | 39 | 2 | 1289 |
-| 360d | 2026-01-03 | 31 | 277 | 2 | 80 | 2 | 1727 |
-| last720d | 2025-01-08 | 52 | 387 | 2 | 202 | 4 | 2418 |
+| 30d | 2026-11-30 | 4 | 14 | 2 | 2 | 1 | 47 |
+| last60d | 2026-10-31 | 10 | 54 | 2 | 12 | 2 | 529 |
+| 90d | 2026-10-01 | 12 | 78 | 2 | 19 | 2 | 614 |
+| last180d | 2026-07-03 | 21 | 191 | 3 | 38 | 2 | 1310 |
+| 360d | 2026-01-04 | 32 | 280 | 3 | 80 | 2 | 1748 |
+| last720d | 2025-01-09 | 53 | 390 | 3 | 201 | 4 | 2435 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [telepresence-darwin-amd64](https://github.com/telepresenceio/telepresence/releases/download/v2.35.1/telepresence-darwin-amd64) | 100.3 MiB | `native/darwin/x64` |
-| [telepresence-darwin-amd64.pkg](https://github.com/telepresenceio/telepresence/releases/download/v2.35.1/telepresence-darwin-amd64.pkg) | 31.0 MiB | `native/darwin/x64` |
-| [telepresence-darwin-arm64](https://github.com/telepresenceio/telepresence/releases/download/v2.35.1/telepresence-darwin-arm64) | 94.2 MiB | `native/darwin/arm64` |
-| [telepresence-darwin-arm64.pkg](https://github.com/telepresenceio/telepresence/releases/download/v2.35.1/telepresence-darwin-arm64.pkg) | 27.2 MiB | `native/darwin/arm64` |
-| [telepresence-linux-amd64](https://github.com/telepresenceio/telepresence/releases/download/v2.35.1/telepresence-linux-amd64) | 128.3 MiB | `native/linux/x64` |
-| [telepresence-linux-amd64.deb](https://github.com/telepresenceio/telepresence/releases/download/v2.35.1/telepresence-linux-amd64.deb) | 38.6 MiB | `native/linux/x64` |
-| [telepresence-linux-amd64.rpm](https://github.com/telepresenceio/telepresence/releases/download/v2.35.1/telepresence-linux-amd64.rpm) | 40.3 MiB | `native/linux/x64` |
-| [telepresence-linux-arm64](https://github.com/telepresenceio/telepresence/releases/download/v2.35.1/telepresence-linux-arm64) | 121.5 MiB | `native/linux/arm64` |
-| [telepresence-linux-arm64.deb](https://github.com/telepresenceio/telepresence/releases/download/v2.35.1/telepresence-linux-arm64.deb) | 35.5 MiB | `native/linux/arm64` |
-| [telepresence-linux-arm64.rpm](https://github.com/telepresenceio/telepresence/releases/download/v2.35.1/telepresence-linux-arm64.rpm) | 37.0 MiB | `native/linux/arm64` |
-| [telepresence-windows-amd64.msi](https://github.com/telepresenceio/telepresence/releases/download/v2.35.1/telepresence-windows-amd64.msi) | 22.3 MiB | `native/win/x64` |
-| [telepresence-windows-amd64.zip](https://github.com/telepresenceio/telepresence/releases/download/v2.35.1/telepresence-windows-amd64.zip) | 34.7 MiB | `native/win/x64` |
-| [telepresence-windows-arm64.msi](https://github.com/telepresenceio/telepresence/releases/download/v2.35.1/telepresence-windows-arm64.msi) | 20.1 MiB | `native/win/arm64` |
-| [telepresence-windows-arm64.zip](https://github.com/telepresenceio/telepresence/releases/download/v2.35.1/telepresence-windows-arm64.zip) | 31.2 MiB | `native/win/arm64` |
+| [telepresence-darwin-amd64](https://github.com/telepresenceio/telepresence/releases/download/v2.35.2/telepresence-darwin-amd64) | 100.8 MiB | `native/darwin/x64` |
+| [telepresence-darwin-amd64.pkg](https://github.com/telepresenceio/telepresence/releases/download/v2.35.2/telepresence-darwin-amd64.pkg) | 31.2 MiB | `native/darwin/x64` |
+| [telepresence-darwin-arm64](https://github.com/telepresenceio/telepresence/releases/download/v2.35.2/telepresence-darwin-arm64) | 94.8 MiB | `native/darwin/arm64` |
+| [telepresence-darwin-arm64.pkg](https://github.com/telepresenceio/telepresence/releases/download/v2.35.2/telepresence-darwin-arm64.pkg) | 27.4 MiB | `native/darwin/arm64` |
+| [telepresence-linux-amd64](https://github.com/telepresenceio/telepresence/releases/download/v2.35.2/telepresence-linux-amd64) | 129.1 MiB | `native/linux/x64` |
+| [telepresence-linux-amd64.deb](https://github.com/telepresenceio/telepresence/releases/download/v2.35.2/telepresence-linux-amd64.deb) | 38.8 MiB | `native/linux/x64` |
+| [telepresence-linux-amd64.rpm](https://github.com/telepresenceio/telepresence/releases/download/v2.35.2/telepresence-linux-amd64.rpm) | 40.6 MiB | `native/linux/x64` |
+| [telepresence-linux-arm64](https://github.com/telepresenceio/telepresence/releases/download/v2.35.2/telepresence-linux-arm64) | 122.3 MiB | `native/linux/arm64` |
+| [telepresence-linux-arm64.deb](https://github.com/telepresenceio/telepresence/releases/download/v2.35.2/telepresence-linux-arm64.deb) | 35.7 MiB | `native/linux/arm64` |
+| [telepresence-linux-arm64.rpm](https://github.com/telepresenceio/telepresence/releases/download/v2.35.2/telepresence-linux-arm64.rpm) | 37.1 MiB | `native/linux/arm64` |
+| [telepresence-windows-amd64.msi](https://github.com/telepresenceio/telepresence/releases/download/v2.35.2/telepresence-windows-amd64.msi) | 22.4 MiB | `native/win/x64` |
+| [telepresence-windows-amd64.zip](https://github.com/telepresenceio/telepresence/releases/download/v2.35.2/telepresence-windows-amd64.zip) | 34.9 MiB | `native/win/x64` |
+| [telepresence-windows-arm64.msi](https://github.com/telepresenceio/telepresence/releases/download/v2.35.2/telepresence-windows-arm64.msi) | 20.3 MiB | `native/win/arm64` |
+| [telepresence-windows-arm64.zip](https://github.com/telepresenceio/telepresence/releases/download/v2.35.2/telepresence-windows-arm64.zip) | 31.3 MiB | `native/win/arm64` |
 
 ## 改进这些数据
 
@@ -93,4 +93,4 @@ telepresence 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:57:39Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T07:40:51Z._
