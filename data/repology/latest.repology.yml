@@ -1,53 +1,14 @@
-- repo: wakemeops
-  subrepo: devops
-  binname: telepresence
-  visiblename: telepresence
-  version: 2.18.1
-  origversion: 2.18.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: nix_stable_24_11
+- repo: aur
   srcname: telepresence2
+  binname: telepresence2
   visiblename: telepresence2
-  version: 2.20.2
-  origversion: null
-  status: outdated
+  version: 2.35.0
+  origversion: 2.35.0-1
+  status: newest
   summary: Local development against a remote Kubernetes or OpenShift cluster
   maintainers:
-    - mauricioscheffer@gmail.com
-    - me@vil.so
-  licenses:
-    - Apache-2.0
-- repo: wakemeops
-  subrepo: devops
-  binname: telepresence
-  visiblename: telepresence
-  version: 2.18.0
-  origversion: 2.18.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: telepresence
-  visiblename: telepresence
-  version: 2.17.1
-  origversion: 2.17.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: nix_stable_25_05
-  srcname: telepresence2
-  visiblename: telepresence2
-  version: 2.22.4
-  origversion: null
-  status: outdated
-  summary: Local development against a remote Kubernetes or OpenShift cluster
-  maintainers:
-    - mauricioscheffer@gmail.com
-    - me@vil.so
-    - me@wrb.bz
+    - xiayesuifeng@aur
+    - cwrau@aur
   licenses:
     - Apache-2.0
 - repo: nix_stable_25_11
@@ -62,66 +23,6 @@
     - me@vil.so
     - me@wrb.bz
     - thesn10@github
-  licenses:
-    - Apache-2.0
-- repo: wakemeops
-  subrepo: devops
-  binname: telepresence
-  visiblename: telepresence
-  version: 2.17.0
-  origversion: 2.17.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: telepresence
-  visiblename: telepresence
-  version: 2.16.1
-  origversion: 2.16.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: telepresence
-  visiblename: telepresence
-  version: 2.16.0
-  origversion: 2.16.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: devops
-  binname: telepresence
-  visiblename: telepresence
-  version: 2.19.0
-  origversion: 2.19.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: aur
-  srcname: telepresence2-git
-  binname: telepresence2-git
-  visiblename: telepresence2-git
-  version: 2.4.0.r1.gd31d1761
-  origversion: 2.4.0.r1.gd31d1761-1
-  status: rolling
-  summary: Local development against a remote Kubernetes or OpenShift cluster
-  maintainers:
-    - xiayesuifeng@aur
-  licenses:
-    - Apache
-- repo: nix_stable_24_05
-  srcname: telepresence2
-  visiblename: telepresence2
-  version: 2.18.0
-  origversion: null
-  status: outdated
-  summary: Local development against a remote Kubernetes or OpenShift cluster
-  maintainers:
-    - mauricioscheffer@gmail.com
-    - me@vil.so
   licenses:
     - Apache-2.0
 - repo: aur
@@ -149,28 +50,64 @@
   licenses:
     - Apache
 - repo: aur
-  srcname: telepresence2
-  binname: telepresence2
-  visiblename: telepresence2
-  version: 2.34.1
-  origversion: 2.34.1-1
+  srcname: telepresence2-bin
+  binname: telepresence2-bin
+  visiblename: telepresence2-bin
+  version: 2.35.0
+  origversion: 2.35.0-1
   status: newest
   summary: Local development against a remote Kubernetes or OpenShift cluster
   maintainers:
-    - xiayesuifeng@aur
     - cwrau@aur
   licenses:
     - Apache-2.0
 - repo: aur
-  srcname: telepresence2-bin
-  binname: telepresence2-bin
-  visiblename: telepresence2-bin
-  version: 2.34.1
-  origversion: 2.34.1-1
-  status: newest
+  srcname: telepresence2-git
+  binname: telepresence2-git
+  visiblename: telepresence2-git
+  version: 2.4.0.r1.gd31d1761
+  origversion: 2.4.0.r1.gd31d1761-1
+  status: rolling
   summary: Local development against a remote Kubernetes or OpenShift cluster
   maintainers:
-    - cwrau@aur
+    - xiayesuifeng@aur
+  licenses:
+    - Apache
+- repo: nix_stable_24_05
+  srcname: telepresence2
+  visiblename: telepresence2
+  version: 2.18.0
+  origversion: null
+  status: outdated
+  summary: Local development against a remote Kubernetes or OpenShift cluster
+  maintainers:
+    - mauricioscheffer@gmail.com
+    - me@vil.so
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_24_11
+  srcname: telepresence2
+  visiblename: telepresence2
+  version: 2.20.2
+  origversion: null
+  status: outdated
+  summary: Local development against a remote Kubernetes or OpenShift cluster
+  maintainers:
+    - mauricioscheffer@gmail.com
+    - me@vil.so
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_05
+  srcname: telepresence2
+  visiblename: telepresence2
+  version: 2.22.4
+  origversion: null
+  status: outdated
+  summary: Local development against a remote Kubernetes or OpenShift cluster
+  maintainers:
+    - mauricioscheffer@gmail.com
+    - me@vil.so
+    - me@wrb.bz
   licenses:
     - Apache-2.0
 - repo: nix_stable_26_05
@@ -248,6 +185,67 @@
     - thesn10@github
   licenses:
     - Apache-2.0
+- repo: vaur
+  srcname: telepresence
+  binname: telepresence
+  visiblename: telepresence
+  version: "0.109"
+  origversion: 0.109-1
+  status: legacy
+  summary: Local development against a remote Kubernetes or OpenShift cluster
+  maintainers:
+    - iarabatista@aur
+  licenses:
+    - Apache
+- repo: vaur
+  srcname: telepresence-git
+  binname: telepresence-git
+  visiblename: telepresence-git
+  version: _
+  origversion: _-1
+  status: rolling
+  summary: Local development against a remote Kubernetes or OpenShift cluster - http://www.telepresence.io
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - Apache
+- repo: vaur
+  srcname: telepresence2
+  binname: telepresence2
+  visiblename: telepresence2
+  version: 2.34.1
+  origversion: 2.34.1-1
+  status: outdated
+  summary: Local development against a remote Kubernetes or OpenShift cluster
+  maintainers:
+    - xiayesuifeng@aur
+    - cwrau@aur
+  licenses:
+    - Apache-2.0
+- repo: vaur
+  srcname: telepresence2-bin
+  binname: telepresence2-bin
+  visiblename: telepresence2-bin
+  version: 2.35.0
+  origversion: 2.35.0-1
+  status: newest
+  summary: Local development against a remote Kubernetes or OpenShift cluster
+  maintainers:
+    - cwrau@aur
+  licenses:
+    - Apache-2.0
+- repo: vaur
+  srcname: telepresence2-git
+  binname: telepresence2-git
+  visiblename: telepresence2-git
+  version: 2.4.0.r1.gd31d1761
+  origversion: 2.4.0.r1.gd31d1761-1
+  status: rolling
+  summary: Local development against a remote Kubernetes or OpenShift cluster
+  maintainers:
+    - xiayesuifeng@aur
+  licenses:
+    - Apache
 - repo: void_x86_64
   subrepo: x86_64
   srcname: telepresence
@@ -339,6 +337,69 @@
   visiblename: telepresence
   version: 2.19.1
   origversion: 2.19.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: telepresence
+  visiblename: telepresence
+  version: 2.19.0
+  origversion: 2.19.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: telepresence
+  visiblename: telepresence
+  version: 2.18.1
+  origversion: 2.18.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: telepresence
+  visiblename: telepresence
+  version: 2.18.0
+  origversion: 2.18.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: telepresence
+  visiblename: telepresence
+  version: 2.17.1
+  origversion: 2.17.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: telepresence
+  visiblename: telepresence
+  version: 2.17.0
+  origversion: 2.17.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: telepresence
+  visiblename: telepresence
+  version: 2.16.1
+  origversion: 2.16.1-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: devops
+  binname: telepresence
+  visiblename: telepresence
+  version: 2.16.0
+  origversion: 2.16.0-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
