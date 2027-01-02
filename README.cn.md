@@ -14,12 +14,12 @@ x install telepresence
 
 ## 代码洞察
 
-合计: **195,494** 行代码（覆盖前 5 种语言、共 **1300** 个文件）。
+合计: **196,212** 行代码（覆盖前 5 种语言、共 **1304** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 178,405 | 23,938 | 22,608 | 1207 |
-| Yaml | 9,901 | 408 | 151 | 77 |
+| Go | 179,046 | 24,033 | 22,695 | 1211 |
+| Yaml | 9,978 | 408 | 151 | 77 |
 | Svg | 1,764 | 0 | 0 | 2 |
 | Json | 1,636 | 0 | 0 | 6 |
 | Protobuf | 1,018 | 812 | 540 | 8 |
@@ -43,27 +43,27 @@ x install telepresence
 ## 发布
 
 - **最新版本**: `v2.36.0` (2026-12-31)
-- **最近提交**: 2026-12-31
+- **最近提交**: 2027-01-01
 - **Release 含资产**: 14 个
 
 ## 流行度
 
-- **Star**: 7,345 · **Fork**: 593 · **开放 issue**: 2,084 · **贡献者**: 125
+- **Star**: 7,345 · **Fork**: 593 · **开放 issue**: 2,084 · **贡献者**: 126
 
 ## 累计统计
 
-- **发布数**: 92 · **已合并 PR**: 1967 · **开放 PR**: 2 · **已关闭 issue**: 2075 · **开放 issue**: 9 · **提交数**: 11616
+- **发布数**: 92 · **已合并 PR**: 1970 · **开放 PR**: 2 · **已关闭 issue**: 2077 · **开放 issue**: 7 · **提交数**: 11623
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 5 | 16 | 1 | 2 | 2 | 58 |
-| last60d | 2026-11-02 | 11 | 52 | 1 | 7 | 3 | 540 |
-| 90d | 2026-10-03 | 13 | 82 | 1 | 19 | 3 | 625 |
-| last180d | 2026-07-05 | 21 | 194 | 2 | 38 | 3 | 1321 |
-| 360d | 2026-01-06 | 33 | 284 | 2 | 80 | 3 | 1759 |
-| last720d | 2025-01-11 | 54 | 394 | 2 | 201 | 5 | 2446 |
+| 30d | 2026-12-03 | 4 | 19 | 1 | 4 | 0 | 65 |
+| last60d | 2026-11-03 | 11 | 55 | 1 | 9 | 1 | 547 |
+| 90d | 2026-10-04 | 13 | 85 | 1 | 21 | 1 | 632 |
+| last180d | 2026-07-06 | 21 | 197 | 2 | 39 | 1 | 1328 |
+| 360d | 2026-01-07 | 33 | 287 | 2 | 82 | 1 | 1766 |
+| last720d | 2025-01-12 | 54 | 397 | 2 | 203 | 3 | 2453 |
 
 ## Release 资产
 
@@ -84,15 +84,6 @@ x install telepresence
 | [telepresence-windows-arm64.msi](https://github.com/telepresenceio/telepresence/releases/download/v2.36.0/telepresence-windows-arm64.msi) | 22.1 MiB | `native/win/arm64` |
 | [telepresence-windows-arm64.zip](https://github.com/telepresenceio/telepresence/releases/download/v2.36.0/telepresence-windows-arm64.zip) | 33.6 MiB | `native/win/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/telepresence) 上共有 **73** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**10** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Nix unstable | `0.109` | 🪦 legacy |
-| Void | `2.20.3` | ⚠️ outdated |
-
 ## 改进这些数据
 
 telepresence 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `telepresence` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -102,4 +93,4 @@ telepresence 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T07:55:33Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T07:33:51Z._
